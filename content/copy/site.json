@@ -33,7 +33,7 @@
     {
       "id": "tarif-dames",
       "label": "Dames",
-      "price": "CHF 80.- (shampoing, coupe, séchage)"
+      "price": "CHF 82.- (shampoing, coupe, séchage)"
     },
     {
       "id": "tarif-hommes",
@@ -48,12 +48,12 @@
     {
       "id": "tarif-enfants",
       "label": "Enfants",
-      "price": "CHF 25.- jusqu'à 10 ans / CHF 30.- jusqu'à 15 ans"
+      "price": "CHF 27.- jusqu'à 10 ans / CHF 35.- jusqu'à 15 ans"
     },
     {
       "id": "tarif-shampoing-sechage",
       "label": "Shampoing + séchage uniquement",
-      "price": "CHF 45.-"
+      "price": "CHF 47.-"
     }
   ],
   "carouselItems": [
